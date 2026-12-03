@@ -1529,6 +1529,7 @@ details.is-closing .content-wrapper {
        justify-content:center!important;
        left:0;
        right:0;
+       z-index:10!important
      }
      .intro-panel-box-content h1 {
        font-size:4rem!important;
