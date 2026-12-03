@@ -295,8 +295,6 @@
                 justify-content:center;
                 align-items: center
         }
-
-
 </style>
 </head>
 <body>
@@ -375,97 +373,96 @@
                 </div>
                 <div class="main-panel-1">
                         <div class="panel-box-content">
-  <!-- The canvas where the Matrix effect will draw -->
-  <canvas id="matrixCanvas"></canvas>
+<canvas id="matrixCanvas"></canvas>
+<script>
+const canvas = document.getElementById('matrixCanvas');
+const ctx = canvas.getContext('2d');
 
-  <script>
-    const canvas = document.getElementById('matrixCanvas');
-    const ctx = canvas.getContext('2d');
+// Settings
+const COLOR = '#FFD700'; // Classic Gold
+const SPEED = .4;
+const SPIN = 15;
+const CHARS = "01ABCXYZ$#*+=<>";
 
-    // Settings translated from your Python constants
-    const COLOR = 'rgb(255, 215, 0)'; // Metallic Gold	#D4AF37	rgb(212, 175, 55)	A richer, deeper antique gold   Light Gold	#FAFAD2	rgb(250, 250, 210)	Soft pale gold (good for leading characters)
-    const SPEED = .5;                 // try 2
-    const SPIN = 15;                 // try 45
-    const S = 34;                    // Font size & grid spacing
-    const CHARS = "01ABCXYZ$#*+=<>";
+let S; // Changed from 'const' to 'let' so it can adapt to screen size
+let cols, rows, drops, speed;
 
-    let cols, rows, drops, speed;
+function init() {
+  canvas.width = window.innerWidth;
+  canvas.height = window.innerHeight;
 
-    // Initialize or resize the canvas to fit the screen
-    function init() {
-      canvas.width = window.innerWidth;
-      canvas.height = window.innerHeight;
+  // Responsive font size & grid spacing based on screen width
+  if (canvas.width < 600) {
+    S = 16; // Mobile phones
+  } else if (canvas.width < 1024) {
+    S = 24; // Tablets
+  } else {
+    S = 34; // Desktop monitors
+  }
 
-      cols = Math.floor(canvas.width / S);
-      rows = Math.floor(canvas.height / S);
+  cols = Math.floor(canvas.width / S);
+  rows = Math.floor(canvas.height / S);
 
-      // 3 drops per column, matching the Python nested list
-      drops = Array.from({ length: cols }, () =>
-        Array.from({ length: 3 }, () => Math.floor(Math.random() * (rows * 2)) - rows)
-      );
+  // Recalculate drops so columns fill the screen width cleanly
+  drops = Array.from({ length: cols }, () =>
+    Array.from({ length: 3 }, () => Math.floor(Math.random() * (rows * 2)) - rows)
+  );
 
-      // Random speed multiplier per column (0.5 to 1.0)
-      speed = Array.from({ length: cols }, () => Math.random() * 0.5 + 0.5);
-    }
+  speed = Array.from({ length: cols }, () => Math.random() * 0.5 + 0.5);
+}
 
-    // Helper function to draw a rotated character (replaces Python's glyph())
-    function drawGlyph(color, angleDeg, x, y) {
-      const char = CHARS[Math.floor(Math.random() * CHARS.length)];
-      ctx.save();
-      // Move origin to the center of the character cell so it spins in place
-      ctx.translate(x + S / 2, y + S / 2);
-      ctx.rotate((angleDeg * Math.PI) / 180);
-      ctx.fillStyle = color;
-      ctx.font = `bold ${S}px Menlo, monospace`;
-      ctx.textAlign = 'center';
-      ctx.textBaseline = 'middle';
-      ctx.fillText(char, 0, 0);
-      ctx.restore();
-    }
+function drawGlyph(color, angleDeg, x, y) {
+  const char = CHARS[Math.floor(Math.random() * CHARS.length)];
+  ctx.save();
+  ctx.translate(x + S / 2, y + S / 2);
+  ctx.rotate((angleDeg * Math.PI) / 180);
+  ctx.fillStyle = color;
+  ctx.font = `bold ${S}px Menlo, monospace`; // 'S' sets the pixel font size here
+  ctx.textAlign = 'center';
+  ctx.textBaseline = 'middle';
+  ctx.fillText(char, 0, 0);
+  ctx.restore();
+}
 
-    let lastTime = 0;
-    const fpsInterval = 60; // Matches pygame.time.wait(30)
+let lastTime = 0;
+const fpsInterval = 30;
 
-    function draw(timestamp) {
-      requestAnimationFrame(draw);
+function draw(timestamp) {
+  requestAnimationFrame(draw);
 
-      // Throttle frame rate to match the Python delay
-      if (timestamp - lastTime < fpsInterval) return;
-      lastTime = timestamp;
+  if (timestamp - lastTime < fpsInterval) return;
+  lastTime = timestamp;
 
-      // Semi-transparent black overlay for the fading trail (replaces fade.set_alpha(20))
-      ctx.fillStyle = 'rgba(0, 0, 0, 0.08)';
-      ctx.fillRect(0, 0, canvas.width, canvas.height);
+  ctx.fillStyle = 'rgba(0, 0, 0, 0.08)';
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
 
-      for (let i = 0; i < cols; i++) {
-        const d = drops[i];
-        for (let k = 0; k < d.length; k++) {
-          const y = d[k];
-          const a = (y * SPIN + i * 40) % 360;
-          const x = i * S;
+  for (let i = 0; i < cols; i++) {
+    const d = drops[i];
+    for (let k = 0; k < d.length; k++) {
+      const y = d[k];
+      const a = (y * SPIN + i * 40) % 360;
+      const x = i * S;
 
-          // Draw green trailing character
-          drawGlyph(COLOR, a, x, y * S - S);
-          // Draw white leading character
-          drawGlyph('white', a, x, y * S);
+      drawGlyph(COLOR, a, x, y * S - S);
+      drawGlyph('white', a, x, y * S);
 
-          // Fixed typo: '<script' changed back to '<'
-          if (Math.random() < speed[i]) {
-            d[k] += SPEED;
-          }
+      if (Math.random() < speed[i]) {
+        d[k] += SPEED;
+      }
 
-          // Reset drop above the screen once it falls past the bottom
-          if (y > rows) {
-            d[k] = Math.floor(Math.random() * 21) - 20;
-          }
-        }
+      if (y > rows) {
+        d[k] = Math.floor(Math.random() * 21) - 20;
       }
     }
+  }
+}
 
-    window.addEventListener('resize', init);
-    init();
-    requestAnimationFrame(draw);
-  </script>
+window.addEventListener('resize', init);
+init();
+requestAnimationFrame(draw);
+
+</script>
+
                         <h2 class="left">Web Design, Development And SEO Solutions</h2>
                         <h3>Downtown Toronto Studio Location</h3>
                         </div>
