@@ -46,6 +46,26 @@
       z-index:15;
       color:#FFF!important
     }
+    h4 {
+      position: relative;
+      display: inline-block;
+      font-size: 2.5rem;
+      line-height:1;
+      width:90%;
+      margin:10px auto!important;
+      padding:5px 5%;
+      text-align:center;
+      font-weight: 700;
+      background: linear-gradient(90deg in oklch, #ff007f, #7928ca, #0070f3);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent !important;
+      -webkit-text-fill-color: transparent !important;
+      z-index: 1;
+      filter: 
+        drop-shadow(0 1px #111111)
+    }
+
     p {
       color:#000;
       width:750px;
@@ -696,17 +716,7 @@
       color:#FFF;
       text-shadow:-1px -1px 0 #000, 1px -1px 0 #000,-1px  1px 0 #000, 1px  1px 0 #000
     }
-    .panel-box-content h4 {
-      font-size:2.5rem;
-      line-height:1;
-      color:#FFF;
-      font-weight:bold;
-      width:90%;
-      margin:20px auto!important;
-      padding:5px 5%;
-      text-align:center;
-      text-shadow:-1px -1px 0 #000, 1px -1px 0 #000,-1px  1px 0 #000, 1px  1px 0 #000
-    }
+
     .panel-box-content h5 {
       font-size:1.8rem;
       line-height:1;
@@ -1605,8 +1615,6 @@ details.is-closing .content-wrapper {
       line-height:1;
       margin:5px auto;
       padding:0;
-      color:#FFF;
-      text-shadow:-1px -1px 0 #000, 1px -1px 0 #000,-1px  1px 0 #000, 1px  1px 0 #000;
     }
     .panel-box-content h5 {
       display:block;
