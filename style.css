@@ -1148,22 +1148,26 @@ details.is-closing .content-wrapper {
       object-position:center
     }
     .this-box:hover {
-      border:1px solid #FFF;
+      border:1px solid gold;
       transition:border .2s ease-in;
       background:rgb(255 255 255 /.1);
       transition:background .2s ease-in
     }
     .this-box h4, .this-box i {
-      text-shadow:-1px -1px 0 #000, 1px -1px 0 #000,-1px  1px 0 #000, 1px  1px 0 #000;
       font-size:18px;
       line-height:1;
+      background: #FFF;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent !important;
+      -webkit-text-fill-color: transparent !important;
+      color:#FFF!important;
       max-width:90%!important;
       padding:0 5%!important;
       top:0;
       margin:10px auto!important;
       text-align:center;
       height:auto;
-      color:#FFF!important;
     }
     .this-box-item {
       display:block;
