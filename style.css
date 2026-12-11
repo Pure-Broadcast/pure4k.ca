@@ -665,13 +665,11 @@
     .intro-panel-box-content h3, .outro-panel-box-content h4 {
       font-size:1.6rem;
       line-height:1;
-      color:#FFF;
       font-weight:bold;
       width:100%;
       margin:20px auto;
       padding:0px 10px;
       text-align:center;
-      text-shadow:-1px -1px 0 #000, 1px -1px 0 #000,-1px  1px 0 #000, 1px  1px 0 #000
     }
     .intro-panel-box-content h4, .outro-panel-box-content h5 {
       font-size:2rem;
