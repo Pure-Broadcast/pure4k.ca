@@ -337,8 +337,10 @@
 
               										/* TOP BUTTON */
 
-
-                                  
+    .myBtn-box {
+      z-index:9999!important
+    }
+                              
    .myBtn {
       display:flex;
       position:fixed;
