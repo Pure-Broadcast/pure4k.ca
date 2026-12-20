@@ -4,7 +4,7 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">	
 <url>
 <loc>https://pure4k.ca</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <image:image>
 	    <image:loc>https://pure4k.ca/photos/pure4k-landing-page-uhd.jpg</image:loc>
             <image:title>Modern Tech Solutions For Your Home And Business</image:title>
@@ -27,7 +27,7 @@
 </url>
 <url>
     <loc>https://pure4k.ca/tech.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <image:image>
 	    <image:loc>https://pure4k.ca/media/home-or-tech-solution-toronto-split-screen-hd.jpg</image:loc>
 	    <image:title>A/V And IT Tech Home And Business Services Toronto</image:title>
@@ -78,7 +78,7 @@
 </url>
 <url>
     <loc>https://pure4k.ca/web.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <video:video>
         <video:thumbnail_loc>https://i.ytimg.com/vi/Yw64LWbQIL0/maxresdefault.jpg</video:thumbnail_loc>
         <video:title>Building The Blog Section Of Pure4K</video:title>
@@ -124,15 +124,15 @@
 </url>
 <url>
     <loc>https://pure4k.ca/media.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-20</lastmod>
 </url>
 <url>
     <loc>https://pure4k.ca/blog.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-20</lastmod>
 </url>
 <url>
     <loc>https://pure4k.ca/studio.html</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-29</lastmod>
     <image:image>
        	    <image:loc>https://pure4k.ca/photos/on-air-1920w.jpg</image:loc>
             <image:title>Downtown Toronto 4K A/V Editing Suite + Patio - Pure4K Studio</image:title>
@@ -141,11 +141,11 @@
 </url>
 <url>
     <loc>https://pure4k.ca/about.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-20</lastmod>
 </url>
 <url>
     <loc>https://pure4k.ca/blogs/pirelli-driving-seminar-for-driving-unlimited.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <image:image>
        	    <image:loc>https://i.ytimg.com/vi/s63RYVkVKuk/maxresdefault.jpg</image:loc>
             <image:title>Pirelli Driving Seminar For Driving Unlimited - Pure4K Blog</image:title>
@@ -168,7 +168,7 @@
 </url>
 <url>
     <loc>https://pure4k.ca/blogs/toronto-zombie-march-2011.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-20</lastmod>
     <image:image>
 	    <image:loc>https://pure4k.ca/media/zombie-march-clown-hd.jpg</image:loc>
             <image:title>Toronto Zombie March 2011 - Pure4K Blog Post</image:title>
