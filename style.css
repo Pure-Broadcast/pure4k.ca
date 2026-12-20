@@ -525,7 +525,7 @@
       width: 100%!important;
       height: 100%;
       z-index: -1;
-      overflow: hidden!important;
+      overflow: hidden!important
     }
     .intro-panel-bg img {
       position: absolute;
@@ -539,6 +539,17 @@
       min-width: calc(100vh * 16 / 9);
       z-index:-1;
       overflow:hidden!important
+    }
+    .intro-panel-bg-dark {
+      position: absolute;
+      display:block;
+      top: 0;
+      left: 0;
+      width: 100%!important;
+      height: 100%;
+      z-index: -1;
+      overflow: hidden!important;
+      filter: brightness(50%)
     }
     .intro-panel-bg .soft-right img {
       left:25vw;
