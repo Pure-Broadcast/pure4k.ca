@@ -551,7 +551,7 @@
       top: 0;
       left: 0;
       width: 100%!important;
-      height: 100vh;
+      height: 100dvh;
       z-index: 0;
       overflow: hidden!important;
       filter: brightness(50%)
