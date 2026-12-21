@@ -28,22 +28,28 @@
     .page-title {
       position:absolute;
       display:flex;
-      width:50%!important;
-      max-width:auto!important;
+      width:auto!important;
+      max-width:50%!important;
       height:5vh!important;
       justify-content:center;
       align-items:center;
       top:0!important;
-      right:0!important;
-      color:#FFF!important;
-      text-shadow:-1px -1px 0 #000, 1px -1px 0 #000,-1px  1px 0 #000, 1px  1px 0 #000;
-      margin:0;
+      left:50%;
+      right:0;
+      margin:auto;
       padding:0;
       z-index:15!important
     }
     .page-title a {
       z-index:15;
-      color:#FFF!important
+      color:#FFF!important;
+      text-shadow:-1px -1px 0 #000, 1px -1px 0 #000,-1px  1px 0 #000, 1px  1px 0 #000;
+    }
+    .page-title a:hover {
+      color:#000!important;
+      text-shadow:-1px -1px 0#FFF, 1px -1px 0 #FFF,-1px  1px 0 #FFF, 1px  1px 0 #FFF;
+
+    }
     }
     h4 {
       position: relative;
