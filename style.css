@@ -69,7 +69,7 @@
       filter: 
         drop-shadow(0 1px #111111);
       filter: 
-        drop-shadow(2px 0 2px #FFF);
+        drop-shadow(1px 0 0 #FFF);
     }
 
     p {
@@ -2121,7 +2121,7 @@ details.is-closing .content-wrapper {
     header {
       height:3vh
     }
-      .page-title a {
+    .page-title a {
       display:flex;
       top:0;
       left:0!important;
