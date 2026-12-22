@@ -550,18 +550,20 @@
       display:flex;
       top: 0;
       left: 0;
-      width: 100%!important;
+      width: auto!important;
       height: 100dvh!important;
       z-index: 0;
+      aspect-ratio: 16 / 9!important;
       overflow: hidden!important;
       filter: brightness(50%)
     }
     .intro-panel-bg-dark img {
       z-index:9;
-      width:auto;
+      width:auto!important;
       min-width:100vw;
       height:100dvh!important;
-      overflow-x:hidden;
+      overflow:hidden;
+      aspect-ratio: 16 / 9!important
     }
     .intro-panel-bg .soft-right img {
       left:25vw;
