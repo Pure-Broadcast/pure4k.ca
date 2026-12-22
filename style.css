@@ -547,7 +547,7 @@
     }
     .intro-panel-bg-dark {
       position: absolute;
-      display:block;
+      display:flex;
       top: 0;
       left: 0;
       width: 100%!important;
@@ -558,7 +558,10 @@
     }
     .intro-panel-bg-dark img {
       z-index:9;
-      height:100dvh!important
+      width:auto;
+      min-width:100vw;
+      height:100dvh!important;
+      overflow-x:hidden;
     }
     .intro-panel-bg .soft-right img {
       left:25vw;
