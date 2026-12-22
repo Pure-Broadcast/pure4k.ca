@@ -1482,7 +1482,41 @@ details.is-closing .content-wrapper {
     }
     
     @media only screen and (max-width: 825px) and (orientation: portrait) {
-     .white-bg {
+    header {
+      height:3vh
+    }
+      .page-title a {
+      display:flex;
+      top:0;
+      left:0!important;
+      right:0;
+      width:100vw!important;
+      height:3vh;
+      justify-content: center!important;
+      align-items: center!important;
+      text-align:center;
+      text-wrap: nowrap;
+      font-size:15px;
+      line-height:1
+    }
+    .pure4k-logo {
+      height:3vh;
+      display:flex;
+      width:auto;
+      align-items:center;
+      right:0;
+      margin-right:5px;
+      top:0;
+    }
+    .nav-toggle-btn {
+      height:3vh;
+      display:flex;
+      top:0;
+      left:0;
+      align-items:center!important;
+      margin-left:5px
+    } 
+    .white-bg {
        height:50%!important;
        bottom:0;
        top:0;
