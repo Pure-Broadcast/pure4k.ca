@@ -650,11 +650,11 @@
     .panel-box-content, .intro-panel-box-content, .outro-panel-box-content {
       display:flex;
       flex-flow:column;
-      height:auto!important;
+      max-height:60%!important;
       width:100%;
       top:0;
       left:0;
-      justify-content:center;
+      justify-content:center!important;
       align-items:center!important;
       margin:0!important;
       padding:0;
@@ -949,10 +949,10 @@
       justify-content:center;
       align-items:center;
       padding:0;
-      margin:20px 50px;
+      margin:5px auto;
       position:relative;
-      width:1280px!important;
-      max-width:90%;
+      width:90%!important;
+      max-width:1280px;
       height:auto!important;
       max-height:100%;
       aspect-ratio:16 / 9!important;
