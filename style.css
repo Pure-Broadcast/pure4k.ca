@@ -465,7 +465,9 @@
     .card-4 { background: linear-gradient(135deg, grey 0%, blue 100%); }
     .card-5 { background: linear-gradient(135deg, #00cc00 0%, #009900 100%); }
     .special-white-bg { display:block;background-color:rgb(0 0 0 /.5);width:100%;height:100%;margin:0;padding:0;right:0;top:0;bottom:0;z-index:9999}
-    .v-card-intro { z-index:9; background: url("/media/hard_rock_cafe_1920w.jpeg") center 15% / cover no-repeat} /* 0 INTRO */
+    .bg-1 {z-index:0; background: url("media/pure4k-hex-background-1-hd.jpg") center center / cover no-repeat} /* red */
+    .bg-2 {z-index:0; background: url("media/pure4k-hex-background-2-hd.jpg") center center / cover no-repeat} /* purple */
+    .bg-3 {z-index:0; background: url("media/pure4k-hex-background-3-hd.jpg") center center / cover no-repeat} /* green */
     .v-card-1 { z-index:3; background: url("/media/pirelli-drive-hd.jpg") center center / cover no-repeat} /* 1 PIRELLI */
     .v-card-2 { z-index:3; background: url("/media/st-lawrence-intro-pic-hd.jpg") center center / cover no-repeat} /* 2 ST. LAWRENCE MARKET */
     .v-card-2A { z-index:3; background: url("/media/st-lawrence-intro-pic-hd.jpg") center center / cover no-repeat} /* 2 ST. LAWRENCE MARKET */
@@ -550,7 +552,7 @@
       display:flex;
       top: 0;
       left: 0;
-      width: auto!important;
+      width: 100dvw!important;
       height: 100dvh!important;
       z-index: 0;
       aspect-ratio: 16 / 9!important;
@@ -560,8 +562,7 @@
     .intro-panel-bg-dark img {
       z-index:9;
       width:auto!important;
-      min-width:100vw;
-      height:100dvh!important;
+      height:100%!important;
       overflow:hidden;
       aspect-ratio: 16 / 9!important
     }
