@@ -1493,13 +1493,17 @@ details.is-closing .content-wrapper {
     left:0;
     right:0;
     bottom:0;
-    height:5vh;
+    height:3vh;
     justify-content:center;
     align-items:center;
-    width:90%!important;
+    width:100%!important;
     text-align:center;
-    margin:auto!important
-    }    
+    margin:auto
+    } 
+    .page-title span {
+      margin:2px;
+      width:auto;
+    }   
     .pure4k-logo {
       height:3vh;
       display:flex;
