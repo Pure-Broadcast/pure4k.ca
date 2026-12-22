@@ -1485,6 +1485,43 @@ details.is-closing .content-wrapper {
     header {
       height:3vh
     }
+    .page-title {
+    position:absolute;
+    display:flex;
+    font-size:14px;
+    top:0;
+    left:0;
+    right:0;
+    bottom:0;
+    height:5vh;
+    justify-content:center;
+    align-items:center;
+    width:90%!important;
+    text-align:center;
+    margin:auto!important
+    }    
+    .pure4k-logo {
+      height:3vh;
+      display:flex;
+      width:auto;
+      align-items:center;
+      right:0;
+      margin-right:5px;
+      top:0;
+    }
+    .pure4k-logo img {
+      height:30px;
+      width:30px
+    }
+    .return-link {
+      display:none
+    }
+    .back-link {
+     display:flex
+    }
+    .myBtn {
+     right:1vw
+    } 
       .page-title a {
       display:flex;
       top:0;
@@ -1499,15 +1536,7 @@ details.is-closing .content-wrapper {
       font-size:15px;
       line-height:1
     }
-    .pure4k-logo {
-      height:3vh;
-      display:flex;
-      width:auto;
-      align-items:center;
-      right:0;
-      margin-right:5px;
-      top:0;
-    }
+    
     .nav-toggle-btn {
       height:3vh;
       display:flex;
@@ -1712,38 +1741,6 @@ details.is-closing .content-wrapper {
       line-height:1;
       font-weight:700!important
     }
-    .page-title {
-    position:absolute;
-    display:flex;
-    font-size:14px;
-    top:0;
-    left:0;
-    right:0;
-    bottom:0;
-    height:5vh;
-    justify-content:center;
-    align-items:center;
-    width:90%!important;
-    text-align:center;
-    margin:auto!important
-    }
-    .page-title a {
-    width:100%;
-    z-index:99999
-    }
-    .pure4k-logo img {
-      height:30px;
-      width:30px
-    }
-    .return-link {
-      display:none
-    }
-    .back-link {
-     display:flex
-    }
-    .myBtn {
-     right:1vw
-    } 
     /* Background Image Hard Left Alignment */
     .intro-panel-bg.hard-left img { 
       left: 0 !important;
