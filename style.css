@@ -93,24 +93,30 @@
     }
     .pure4k-logo {
       display:flex;
-      align-items:center;
+      align-items:center!important;
       justify-content:flex-end;
       position:absolute;
-      width:100vw!important;
+      width:auto!important;
       height:5vh;
       right:.5vw!important;
       top:0!important;
       bottom:0;
       margin:0;
-      z-index:15
+      z-index:99999
     }
     .pure4k-logo img {
-      position:absolute;
+      position:relative;
       display:block;
       z-index:99999;
       height:40px;
       width:40px;
       margin:auto;
+      border-radius:20px
+    }
+    .pure4k-logo img:hover {
+      background-color: #000;
+      border:1px solid gold;
+      cursor: pointer
     }
 
                                                         /* NAVIGATION TOGGLE */
