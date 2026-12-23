@@ -4,7 +4,7 @@
         xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">	
 <url>
 <loc>https://pure4k.ca</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
 	    <image:loc>https://pure4k.ca/photos/pure4k-landing-page-uhd.jpg</image:loc>
             <image:title>Modern Tech Solutions For Your Home And Business</image:title>
@@ -27,7 +27,7 @@
 </url>
 <url>
     <loc>https://pure4k.ca/tech</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
 	    <image:loc>https://pure4k.ca/media/home-or-tech-solution-toronto-split-screen-hd.jpg</image:loc>
 	    <image:title>A/V And IT Tech Home And Business Services Toronto</image:title>
@@ -44,7 +44,7 @@
         <video:restriction relationship="allow"></video:restriction>
         <video:price currency="USD">0</video:price>
         <video:requires_subscription>no</video:requires_subscription>
-	<video:uploader> info="https://pure4k.ca">Pure4K - Your A/V and IT Tech Partner</video:uploader>
+	<video:uploader> info="https://pure4k.ca/tech">Pure4K - Your A/V and IT Tech Partner</video:uploader>
         <video:live>no</video:live>
     </video:video>
     <video:video>
@@ -58,7 +58,7 @@
         <video:restriction relationship="allow"></video:restriction>
         <video:price currency="USD">0</video:price>
         <video:requires_subscription>no</video:requires_subscription>
-	<video:uploader> info="https://pure4k.ca/tech.html">Pure4K- A/V And IT Tech</video:uploader>
+	<video:uploader> info="https://pure4k.ca/tech">Pure4K- A/V And IT Tech</video:uploader>
         <video:live>no</video:live>
     </video:video>
     <video:video>
@@ -72,13 +72,13 @@
         <video:restriction relationship="allow"></video:restriction>
         <video:price currency="USD">0</video:price>
         <video:requires_subscription>no</video:requires_subscription>
-        <video:uploader> info="https://pure4k.ca/tech.html">Pure4K- A/V And IT Solutions</video:uploader>
+        <video:uploader> info="https://pure4k.ca/tech">Pure4K- A/V And IT Solutions</video:uploader>
         <video:live>no</video:live>
     </video:video>
 </url>
 <url>
     <loc>https://pure4k.ca/web</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <video:video>
         <video:thumbnail_loc>https://i.ytimg.com/vi/Yw64LWbQIL0/maxresdefault.jpg</video:thumbnail_loc>
         <video:title>Building The Blog Section Of Pure4K</video:title>
@@ -90,7 +90,7 @@
         <video:restriction relationship="allow"></video:restriction>
         <video:price currency="USD">0</video:price>
         <video:requires_subscription>no</video:requires_subscription>
-        <video:uploader> info="https://pure4k.ca/web.html#design">Pure4K - Web Updates Or Upgrades</video:uploader>
+        <video:uploader> info="https://pure4k.ca/web">Pure4K - Web Updates Or Upgrades</video:uploader>
         <video:live>no</video:live>
     </video:video>
     <video:video>
@@ -104,7 +104,7 @@
         <video:restriction relationship="allow"></video:restriction>
         <video:price currency="USD">0</video:price>
         <video:requires_subscription>no</video:requires_subscription>
-        <video:uploader> info="https://pure4k.ca/web.html#media">Pure4K- 4K Video Content Media Production</video:uploader>
+        <video:uploader> info="https://pure4k.ca/web">Pure4K- 4K Video Content Media Production</video:uploader>
         <video:live>no</video:live>
     </video:video>
     <video:video>
@@ -118,21 +118,21 @@
         <video:restriction relationship="allow"></video:restriction>
         <video:price currency="USD">0</video:price>
         <video:requires_subscription>no</video:requires_subscription>
-	<video:uploader> info="https://pure4k.ca/web.html#dev">Pure4K - Full Stack Developer App</video:uploader>
+	<video:uploader> info="https://pure4k.ca/web">Pure4K - Full Stack Developer App</video:uploader>
         <video:live>no</video:live>
     </video:video>
 </url>
 <url>
     <loc>https://pure4k.ca/media</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
 </url>
 <url>
     <loc>https://pure4k.ca/blog</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
 </url>
 <url>
     <loc>https://pure4k.ca/studio</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
        	    <image:loc>https://pure4k.ca/photos/on-air-1920w.jpg</image:loc>
             <image:title>Downtown Toronto 4K A/V Editing Suite + Patio - Pure4K Studio</image:title>
@@ -145,7 +145,7 @@
 </url>
 <url>
     <loc>https://pure4k.ca/blogs/pirelli-driving-seminar-for-driving-unlimited</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
        	    <image:loc>https://i.ytimg.com/vi/s63RYVkVKuk/maxresdefault.jpg</image:loc>
             <image:title>Pirelli Driving Seminar For Driving Unlimited - Pure4K Blog</image:title>
@@ -162,13 +162,13 @@
         <video:restriction relationship="allow"></video:restriction>
         <video:price currency="USD">0</video:price>
         <video:requires_subscription>no</video:requires_subscription>
-	<video:uploader> info="https://pure4k.ca/blogs/pirelli-driving-seminar-for-driving-unlimitied.html">Pirelli Driving Seminar For Driving Unlimited</video:uploader>
+	<video:uploader> info="https://pure4k.ca/blogs/pirelli-driving-seminar-for-driving-unlimitied">Pirelli Driving Seminar For Driving Unlimited</video:uploader>
         <video:live>no</video:live>
     </video:video>    
 </url>
 <url>
     <loc>https://pure4k.ca/blogs/toronto-zombie-march-2011</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
 	    <image:loc>https://pure4k.ca/media/zombie-march-clown-hd.jpg</image:loc>
             <image:title>Toronto Zombie March 2011 - Pure4K Blog Post</image:title>
@@ -185,13 +185,13 @@
         <video:restriction relationship="allow"></video:restriction>
         <video:price currency="USD">0</video:price>
         <video:requires_subscription>no</video:requires_subscription>
-	<video:uploader> info="https://pure4k.ca/blogs/toronto-zombie-march-2011.html">Pure4K - Toronto Zombie March 2011</video:uploader>
+	<video:uploader> info="https://pure4k.ca/blogs/toronto-zombie-march-2011">Pure4K - Toronto Zombie March 2011</video:uploader>
         <video:live>no</video:live>
     </video:video>
 </url>
 <url>
     <loc>https://pure4k.ca/blogs/toronto-4k-video-production-portfolio</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
 	    <image:loc>https://pure4k.ca/media/shakura-saida-dakota-house-pure4k-hd.jpg</image:loc>
             <image:title>Toronto 4K Video Production Portfolio - Pure4K Blog Post</image:title>
@@ -208,13 +208,13 @@
         <video:restriction relationship="allow"></video:restriction>
         <video:price currency="USD">0</video:price>
         <video:requires_subscription>no</video:requires_subscription>
-	<video:uploader> info="https://pure4k.ca/blogs/toronto-4k-video-production-portfolio.html">Toronto 4K Video Production Portfolio - Pure4K Blog Post</video:uploader>
+	<video:uploader> info="https://pure4k.ca/blogs/toronto-4k-video-production-portfolio">Toronto 4K Video Production Portfolio - Pure4K Blog Post</video:uploader>
         <video:live>no</video:live>
     </video:video>
 </url>
 <url>
     <loc>https://pure4k.ca/blogs/av-and-it-tech-services</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
             <image:loc>https://i.ytimg.com/vi/SFogG8_FVrE/maxresdefault.jpg</image:loc>
 	    <image:title>A/V And IT Tech Services - Pure4K Blog Post</image:title>
@@ -231,13 +231,13 @@
         <video:restriction relationship="allow"></video:restriction>
         <video:price currency="USD">0</video:price>
         <video:requires_subscription>no</video:requires_subscription>
-	<video:uploader> info="https://pure4k.ca/blogs/av-and-it-tech-services.html">A/V And IT Tech Services - Pure4K Blog Post</video:uploader>
+	<video:uploader> info="https://pure4k.ca/blogs/av-and-it-tech-services">A/V And IT Tech Services - Pure4K Blog Post</video:uploader>
         <video:live>no</video:live>
     </video:video>
 </url>
 <url>
     <loc>https://pure4k.ca/blogs/your-av-and-it-tech-partner.html</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
 	    <image:loc>https://i.ytimg.com/vi/kliNL7cITEk/maxresdefault.jpg</image:loc>
 	    <image:title>Your A/V And IT Tech Partner - Pure4K Blog Post</image:title>
@@ -254,13 +254,13 @@
         <video:restriction relationship="allow"></video:restriction>
         <video:price currency="USD">0</video:price>
         <video:requires_subscription>no</video:requires_subscription>
-	<video:uploader> info="https://pure4k.ca/blogs/your-av-and-it-partner.html">Your A/V And IT Partner - Pure4K Blog Post</video:uploader>
+	<video:uploader> info="https://pure4k.ca/blogs/your-av-and-it-partner">Your A/V And IT Partner - Pure4K Blog Post</video:uploader>
         <video:live>no</video:live>
     </video:video>
 </url>
 <url>
     <loc>https://pure4k.ca/blogs/home-or-business-tech-solutions</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
             <image:loc>https://i.ytimg.com/vi/n212f-INsu0/maxresdefault.jpg</image:loc>
             <image:title>Home Or Business Tech Solutions - Pure4K Blog Post</image:title>
@@ -277,13 +277,13 @@
         <video:restriction relationship="allow"></video:restriction>
         <video:price currency="USD">0</video:price>
         <video:requires_subscription>no</video:requires_subscription>
-        <video:uploader> info="https://pure4k.ca/blogs/home-or-business-tech-solutions.html">Home Or Business Tech Solutions - Pure4K Blog Post</video:uploader>
+        <video:uploader> info="https://pure4k.ca/blogs/home-or-business-tech-solutions">Home Or Business Tech Solutions - Pure4K Blog Post</video:uploader>
         <video:live>no</video:live>
     </video:video>
 </url>
 <url>
     <loc>https://pure4k.ca/blogs/ethernet-vs-wifi-tech-tips-from-pure4k</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
             <image:loc>https://i.ytimg.com/vi/UVeTLXO_wDc/maxresdefault.jpg</image:loc>
             <image:title>Ethernet Vs. WiFi - Tech Tips From Pure4K - Pure4K Blog Post</image:title>
@@ -300,13 +300,13 @@
         <video:restriction relationship="allow"></video:restriction>
         <video:price currency="USD">0</video:price>
         <video:requires_subscription>no</video:requires_subscription>
-        <video:uploader> info="https://pure4k.ca/blogs/ethernet-vs-wifi-tech-tips-from-pure4k.html">Ethernet Vs. WiFi - Tech  Tips From Pure4K - Pure4K Blog Post</video:uploader>
+        <video:uploader> info="https://pure4k.ca/blogs/ethernet-vs-wifi-tech-tips-from-pure4k">Ethernet Vs. WiFi - Tech  Tips From Pure4K - Pure4K Blog Post</video:uploader>
         <video:live>no</video:live>
     </video:video>
 </url>
 <url>
     <loc>https://pure4k.ca/blogs/toronto-matrix-we-do-coding</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
             <image:loc>https://i.ytimg.com/vi/9F4uo6UzU-A/hqdefault.jpg</image:loc>
             <image:title>Toronto Matrix We Do Coding - Pure4K Blog Post</image:title>
@@ -323,13 +323,13 @@
         <video:restriction relationship="allow"></video:restriction>
         <video:price currency="USD">0</video:price>
         <video:requires_subscription>no</video:requires_subscription>
-        <video:uploader> info="https://pure4k.ca/blogs/toronto-matrix-we-do-coding.html">Toronto Matrix We Do Coding - Pure4K Blog Post</video:uploader>
+        <video:uploader> info="https://pure4k.ca/blogs/toronto-matrix-we-do-coding">Toronto Matrix We Do Coding - Pure4K Blog Post</video:uploader>
         <video:live>no</video:live>
     </video:video>
 </url>
 <url>
     <loc>https://pure4k.ca/blogs/grace-omalleys-toronto-banana-bar-crawl-sept-2025</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
             <image:loc>https://i.ytimg.com/vi/ssVSWtIo3sU/maxresdefault.jpg</image:loc>
             <image:title>Grace O'Malleys Toronto Banana Bar Crawl - Pure4K Blog Post</image:title>
@@ -346,13 +346,13 @@
         <video:restriction relationship="allow"></video:restriction>
         <video:price currency="USD">0</video:price>
         <video:requires_subscription>no</video:requires_subscription>
-        <video:uploader> info="https://pure4k.ca/blogs/grace-omalleys-toronto-banana-bar-crawl-sept-2025.html">Grace O'Malleys Toronto Banana Bar Crawl Sept. 2025 - Pure4K Blog Post</video:uploader>
+        <video:uploader> info="https://pure4k.ca/blogs/grace-omalleys-toronto-banana-bar-crawl-sept-2025">Grace O'Malleys Toronto Banana Bar Crawl Sept. 2025 - Pure4K Blog Post</video:uploader>
         <video:live>no</video:live>
     </video:video>
 </url>
 <url>
     <loc>https://pure4k.ca/blogs/4bizpos-vs-square-storefront-comparison</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
             <image:loc>https://i.ytimg.com/vi/53NsNs523UQ/maxresdefault.jpg</image:loc>
             <image:title>4BizPOS Vs. Square Storefront Comparison - Pure4K Blog Post</image:title>
@@ -369,13 +369,13 @@
         <video:restriction relationship="allow"></video:restriction>
         <video:price currency="USD">0</video:price>
         <video:requires_subscription>no</video:requires_subscription>
-	<video:uploader> info="https://pure4k.ca/blogs/4bizpos-vs-square-storefront-comparison.html">4BizPOS Vs. Square Storefront Comparison - Pure4K Blog Post</video:uploader>
+	<video:uploader> info="https://pure4k.ca/blogs/4bizpos-vs-square-storefront-comparison">4BizPOS Vs. Square Storefront Comparison - Pure4K Blog Post</video:uploader>
         <video:live>no</video:live>
     </video:video>
 </url>
 <url>
     <loc>https://pure4k.ca/blogs/st-lawrence-farmers-market-saturday-mornings</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
             <image:loc>https://i.ytimg.com/vi/WtezYt3bLcI/maxresdefault.jpg</image:loc>
             <image:title>St. Lawrence Farmers Market Saturday Mornings - Pure4K Blog Post</image:title>
@@ -392,14 +392,14 @@
         <video:restriction relationship="allow"></video:restriction>
         <video:price currency="USD">0</video:price>
         <video:requires_subscription>no</video:requires_subscription>
-        <video:uploader> info="https://pure4k.ca/blogs/st-lawrence-farmers-market-saturday-mornings.html">St. Lawrence Farmers Market Saturday Mornings - Pure4K Blog Post</video:uploader>
+        <video:uploader> info="https://pure4k.ca/blogs/st-lawrence-farmers-market-saturday-mornings">St. Lawrence Farmers Market Saturday Mornings - Pure4K Blog Post</video:uploader>
         <video:live>no</video:live>
     </video:video>
 </url>
 
 <url>
     <loc>https://pure4k.ca/blogs/building-the-blog-section-of-pure4k</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
             <image:loc>https://i.ytimg.com/vi/Yw64LWbQIL0/maxresdefault.jpg</image:loc>
             <image:title>Building The Blog Section Of Pure4K - Pure4K Blog Post</image:title>
@@ -416,13 +416,13 @@
         <video:restriction relationship="allow"></video:restriction>
         <video:price currency="USD">0</video:price>
         <video:requires_subscription>no</video:requires_subscription>
-        <video:uploader> info="https://pure4k.ca/blogs/building-the-blog-section-of-pure4k.html">Building The Blog Section Of Pure4K - Pure4K Blog Post</video:uploader>
+        <video:uploader> info="https://pure4k.ca/blogs/building-the-blog-section-of-pure4k">Building The Blog Section Of Pure4K - Pure4K Blog Post</video:uploader>
         <video:live>no</video:live>
     </video:video>
 </url>
 <url>
     <loc>https://pure4k.ca/blogs/band-of-skulls-exclusive-acoustic-song</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
             <image:loc>https://i.ytimg.com/vi/NyMz1Jj66Zs/maxresdefault.jpg</image:loc>
             <image:title>Band Of Skulls Exclusive Acoustic Song - Pure4K Blog Post</image:title>
@@ -439,13 +439,13 @@
         <video:restriction relationship="allow"></video:restriction>
         <video:price currency="USD">0</video:price>
         <video:requires_subscription>no</video:requires_subscription>
-        <video:uploader> info="https://pure4k.ca/blogs/band-of-skulls-exclusive-acoustic-song.html">Band Of Skulls Exclusive Acoustic Song - Pure4K Blog Post</video:uploader>
+        <video:uploader> info="https://pure4k.ca/blogs/band-of-skulls-exclusive-acoustic-song">Band Of Skulls Exclusive Acoustic Song - Pure4K Blog Post</video:uploader>
         <video:live>no</video:live>
     </video:video>
 </url>
 <url>
     <loc>https://pure4k.ca/blogs/420-rally-yonge-dundas-square-2014</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
             <image:loc>https://i.ytimg.com/vi/2XwZeByiUgo/maxresdefault.jpg</image:loc>
             <image:title>420 Rally Yonge Dundas Square 2014 - Pure4K Blog Post</image:title>
@@ -462,13 +462,13 @@
         <video:restriction relationship="allow"></video:restriction>
         <video:price currency="USD">0</video:price>
         <video:requires_subscription>no</video:requires_subscription>
-	<video:uploader> info="https://pure4k.ca/blogs/420-rally-yonge-dundas-square-2014.html">420 Rally Yonge Dundas Square 2014 - Pure4K Blog Post</video:uploader>
+	<video:uploader> info="https://pure4k.ca/blogs/420-rally-yonge-dundas-square-2014">420 Rally Yonge Dundas Square 2014 - Pure4K Blog Post</video:uploader>
         <video:live>no</video:live>
     </video:video>
 </url>
 <url>
     <loc>https://pure4k.ca/blogs/scrapmen-recycled-metals-introduction</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
             <image:loc>https://i.ytimg.com/vi/G1idrOmLBtY/maxresdefault.jpg</image:loc>
             <image:title>Scrapmen Recycled Metals Introduction - Pure4K Blog Post</image:title>
@@ -485,13 +485,13 @@
         <video:restriction relationship="allow"></video:restriction>
         <video:price currency="USD">0</video:price>
         <video:requires_subscription>no</video:requires_subscription>
-        <video:uploader> info="https://pure4k.ca/blogs/scrapmen-recycled-metals-introduction.html">Scrapmen Recycled Metals Introduction - Pure4K Blog Post</video:uploader>
+        <video:uploader> info="https://pure4k.ca/blogs/scrapmen-recycled-metals-introduction">Scrapmen Recycled Metals Introduction - Pure4K Blog Post</video:uploader>
         <video:live>no</video:live>
     </video:video>
 </url>
 <url>
     <loc>https://pure4k.ca/blogs/band-of-skulls-bassist-emma-richardson-interview-toronto</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
             <image:loc>https://i.ytimg.com/vi/zZb65mKwzSA/maxresdefault.jpg</image:loc>
             <image:title>Band Of Skulls Emma Richardson Interview - Pure4K Blog Post</image:title>
@@ -508,13 +508,13 @@
         <video:restriction relationship="allow"></video:restriction>
         <video:price currency="USD">0</video:price>
         <video:requires_subscription>no</video:requires_subscription>
-        <video:uploader> info="https://pure4k.ca/blogs/band-of-skulls-bassist-emma-richardson-interview-toronto.html">Band Of Skulls Emma Richardson Interview - Pure4K Blog Post </video:uploader>
+        <video:uploader> info="https://pure4k.ca/blogs/band-of-skulls-bassist-emma-richardson-interview-toronto">Band Of Skulls Emma Richardson Interview - Pure4K Blog Post </video:uploader>
         <video:live>no</video:live>
     </video:video>
 </url>
 <url>   
     <loc>https://pure4k.ca/blogs/spoke-club-rooftop-nightclub-tiff-party-2013</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
             <image:loc>https://i.ytimg.com/vi/ldcQzluTfnA/maxresdefault.jpg</image:loc>
             <image:title>Spoke Club Rooftop Nightclub TIFF Party 2013 - Pure4K Blog</image:title>
@@ -531,13 +531,13 @@
         <video:restriction relationship="allow"></video:restriction>
         <video:price currency="USD">0</video:price>
         <video:requires_subscription>no</video:requires_subscription>
-        <video:uploader> info="https://pure4k.ca/blogs/spoke-club-rooftop-nightclub-tiff-party-2013.html">Spoke Club Rooftop Nightclub TIFF Party 2013 - Pure4K Blog</video:uploader>
+        <video:uploader> info="https://pure4k.ca/blogs/spoke-club-rooftop-nightclub-tiff-party-2013">Spoke Club Rooftop Nightclub TIFF Party 2013 - Pure4K Blog</video:uploader>
         <video:live>no</video:live>
     </video:video>
 </url>
 <url>
     <loc>https://pure4k.ca/blogs/anthony-james-photography-behind-the-scenes</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
             <image:loc>https://pure4k.ca/media/anthony-james-photoshoot-pretty-boy-hd.jpg</image:loc>
             <image:title>Anthony James Photography - Behind The Scenes</image:title>
@@ -554,13 +554,13 @@
         <video:restriction relationship="allow"></video:restriction>
         <video:price currency="USD">0</video:price>
         <video:requires_subscription>no</video:requires_subscription>
-        <video:uploader> info="https://pure4k.ca/blogs/anthony-james-photography-behind-the-scenes.html">Anthony James Photography - Behind The Scenes - Pure4K Blog</video:uploader>
+        <video:uploader> info="https://pure4k.ca/blogs/anthony-james-photography-behind-the-scenes">Anthony James Photography - Behind The Scenes - Pure4K Blog</video:uploader>
         <video:live>no</video:live>
     </video:video>
 </url>
 <url>
     <loc>https://pure4k.ca/blogs/furniture-facelift-half-hour-tv-pilot</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
             <image:loc>https://pure4k.ca/media/furniture-facelift-tv-pilot-hd.jpg</image:loc>
             <image:title>Furniture Facelife Half Hour TV Pilot</image:title>
@@ -577,13 +577,13 @@
         <video:restriction relationship="allow"></video:restriction>
         <video:price currency="USD">0</video:price>
         <video:requires_subscription>no</video:requires_subscription>
-        <video:uploader> info="https://pure4k.ca/blogs/furniture-facelift-half-hour-tv-pilot.html">Furniture Facelife Half Hour TV Pilot - Pure4K Blog</video:uploader>
+        <video:uploader> info="https://pure4k.ca/blogs/furniture-facelift-half-hour-tv-pilot">Furniture Facelife Half Hour TV Pilot - Pure4K Blog</video:uploader>
         <video:live>no</video:live>
     </video:video>
 </url>
 <url>
     <loc>https://pure4k.ca/blogs/wifi-what-it-can-see-in-your-home-or-business</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-23</lastmod>
     <image:image>
             <image:loc>https://i.ytimg.com/vi/sLAq3cXPAKI/maxresdefault.jpg</image:loc>
             <image:title>WiFi - What It Can See In Your Home Or Business</image:title>
@@ -600,7 +600,7 @@
         <video:restriction relationship="allow"></video:restriction>
         <video:price currency="USD">0</video:price>
         <video:requires_subscription>no</video:requires_subscription>
-        <video:uploader> info="https://pure4k.ca/blogs/wifi-what-it-can-see-in-your-home-or-business.html">WiFi - What It Can See In Your Home Or Business Pure4K Blog</video:uploader>
+        <video:uploader> info="https://pure4k.ca/blogs/wifi-what-it-can-see-in-your-home-or-business">WiFi - What It Can See In Your Home Or Business Pure4K Blog</video:uploader>
         <video:live>no</video:live>
     </video:video>
 </url>
