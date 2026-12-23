@@ -96,6 +96,7 @@
       align-items:center!important;
       justify-content:flex-end;
       position:absolute;
+      border:1 solid #FFF;
       width:auto!important;
       height:5vh;
       right:.5vw!important;
@@ -111,12 +112,14 @@
       height:40px;
       width:40px;
       margin:auto;
-      border-radius:20px
+      border-radius:20px;
+      transition: all 1s ease-in;
     }
     .pure4k-logo img:hover {
       background-color: #000;
       border:1px solid gold;
-      cursor: pointer
+      cursor: pointer;
+      transition: all .3s ease-in;
     }
 
                                                         /* NAVIGATION TOGGLE */
