@@ -2331,28 +2331,29 @@ details.is-closing .content-wrapper {
       height:3vh
     }
    .cta-btn {
-      margin:0 1vw!important
+      margin-top:10px!important
     }
     .cta-btn a {
-      font-size:.4rem;
+      font-size:.5em;
       line-height:1;
       font-weight:700;
       color:#000;
       height:auto;
-      width:30px;
+      width:40px;
       padding:2px;
       box-shadow:2px 2px 4px grey;
       background-color:#FFF;
       border:1px solid #000;
       text-align:center!important;
       justify-content: center!important;
-      margin-top:3px!important;
+      top:0;
       z-index:99999;
       transition:all 1s ease-in!important
     }
     .page-title a {
       display:flex;
       top:0;
+      margin-top:5px;
       left:0!important;
       right:0;
       width:100vw!important;
