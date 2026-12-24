@@ -1512,8 +1512,8 @@ details.is-closing .content-wrapper {
     text-align:center;
     margin:auto
     } 
-    .page-title span {
-      margin:4px;
+    span {
+      margin:0 4px;
       width:auto;
     }   
     .pure4k-logo {
@@ -2364,6 +2364,9 @@ details.is-closing .content-wrapper {
       text-wrap: nowrap;
       font-size:12px;
       line-height:1
+    }
+    span {
+      margin:0 4px
     }
     .pure4k-logo {
       height:3vh;
