@@ -2330,6 +2330,26 @@ details.is-closing .content-wrapper {
         header {
       height:3vh
     }
+   .cta-btn {
+      margin:0 1vw!important
+    }
+    .cta-btn a {
+      font-size:.4rem;
+      line-height:1;
+      font-weight:700;
+      color:#000;
+      height:auto;
+      width:30px;
+      padding:2px;
+      box-shadow:2px 2px 4px grey;
+      background-color:#FFF;
+      border:1px solid #000;
+      text-align:center!important;
+      justify-content: center!important;
+      margin-top:3px!important;
+      z-index:99999;
+      transition:all 1s ease-in!important
+    }
     .page-title a {
       display:flex;
       top:0;
@@ -2361,12 +2381,13 @@ details.is-closing .content-wrapper {
        padding:0
     }
     .nav-toggle-btn {
-      height:3vh;
+      height:5vh;
       display:flex;
       top:0;
       left:0;
       align-items:center!important;
-      margin-left:5px
+      margin-left:5px;
+      border:none
     } 
      .return-link {
        height:15px;
