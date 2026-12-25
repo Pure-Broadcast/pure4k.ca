@@ -13,7 +13,7 @@
     }
     .heading-primary {
       display:flex;
-      font-size: clamp(1.8rem, -0.11rem + 8.15vw, 6rem);   /* Scales from 2.5rem (40px) on mobile -> 6rem (96px) on desktop */    
+      font-size: clamp(1.8rem, -1.2rem + 12.8vmin, 6rem);   /* Scales from 1.8rem -> 6rem based on the smaller screen dimension */    
       line-height: .9!important;
       font-weight: 700;
       width:90%!important;
@@ -27,7 +27,7 @@
       text-shadow:-2px -2px 0 #000, 2px -2px 0 #000,-2px  2px 0 #000, 2px  2px 0 #000
     }
     .heading-secondary {
-      font-size: clamp(1rem, 0.32rem + 2.91vw, 2.5rem);
+      font-size: clamp(1rem, -0.07rem + 4.57vmin, 2.5rem); /* Scales from 1rem -> 2.5rem */
       line-height: 1;
       font-weight: 700;
       height:auto;
@@ -39,7 +39,7 @@
       text-shadow:-1px -1px 0 #000, 1px -1px 0 #000,-1px  1px 0 #000, 1px  1px 0 #000
     }
     .heading-tertiary {
-      font-size: clamp(0.8rem, 0.31rem + 2.08vw, 1.875rem); 
+      font-size: clamp(0.8rem, 0.03rem + 3.28vmin, 1.875rem);  /* Scales from 0.8rem -> 1.875rem */
       line-height: 1.2;
       font-weight: 600;
       color:#FFF;
@@ -53,7 +53,7 @@
     .heading-quaternary  {
       position: relative;
       display: inline-block;
-      font-size: clamp(1.25rem, 0.57rem + 3.4vw, 3rem);  /* Scales from 1.25rem (20px) on mobile -> 3rem (48px) on desktop */
+      font-size: clamp(1rem, -0.43rem + 6.1vmin, 3rem);   /* Scales from 1rem -> 3rem */
       line-height: .8!important;
       font-weight: 700;
       width:100%;
