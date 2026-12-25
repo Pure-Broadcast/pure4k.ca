@@ -52,14 +52,15 @@
     }
     .heading-quaternary  {
       position: relative;
-      display: inline-block;
+      display: flex;
       font-size: clamp(1rem, -0.43rem + 6.1vmin, 3rem);   /* Scales from 1rem -> 3rem */
       line-height: .9!important;
       font-weight: 700;
-      width:100%;
+      width:95%;
+      justify-content: center;
       margin:10px auto!important;
       padding:5px 2.5%;
-      text-align:center;
+      text-align:center!important;
       background: linear-gradient(90deg in oklch, #ff007f, #7928ca, #0070f3);
       -webkit-background-clip: text;
       background-clip: text;
