@@ -73,12 +73,12 @@
     }
     .heading-quinary {
       font-size: clamp(0.9rem, 0.74rem + 0.69vmin, 1.125rem);   /* Scales from 0.9rem -> 1.125rem */
-      line-height: 1.4;
+      line-height: 1;
       font-weight: 700;
       color:#FFF;
-      width:90%;
-      margin:20px auto!important;
-      padding:0px 5%;
+      width:95%;
+      margin:10px auto!important;
+      padding:0px 2.5%;
       text-align:center;
       text-shadow:-1px -1px 0 #000, 1px -1px 0 #000,-1px  1px 0 #000, 1px  1px 0 #000
     }
@@ -738,18 +738,6 @@
     .panel-box-content h2.center {
       text-align:center;
       width:100vw
-    }
-
-    .panel-box-content h5 {
-      font-size:1.8rem;
-      line-height:1;
-      color:#FFF;
-      font-weight:bold;
-      width:90%;
-      margin:20px auto!important;
-      padding:0px 5%;
-      text-align:center;
-      text-shadow:-1px -1px 0 #000, 1px -1px 0 #000,-1px  1px 0 #000, 1px  1px 0 #000
     }
     .panel-box-content h6 {
       font-size:1.2rem;
