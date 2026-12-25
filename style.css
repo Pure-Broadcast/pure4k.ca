@@ -11,7 +11,104 @@
       -webkit-overflow-scrolling: touch; /* Forces native hardware momentum */
       scroll-snap-type: y mandatory; /* If you are snapping, lock it here */
     }
-    header {
+    .heading-primary {
+      display:flex;
+      font-size:6rem!important;
+      line-height:1!important;
+      color:#FFF!important;
+      width:90%!important;
+      height:auto;
+      top:0!important;
+      left:0;
+      flex-wrap:wrap;
+      margin:2.5vh auto;
+      text-align:left!important;
+      align-items:center;
+      text-shadow:-2px -2px 0 #000, 2px -2px 0 #000,-2px  2px 0 #000, 2px  2px 0 #000
+    }
+    .headomg-primary-2 {
+      display:flex;
+      font-size:6rem;
+      line-height:1;
+      color:#FFF;
+      width:90%;
+      height:auto;
+      top:0!important;
+      left:0;
+      flex-wrap:wrap;
+      margin:2.5vh auto;
+      justify-content:center;
+      text-align:center!important;
+      align-items:center;
+      text-shadow:-2px -2px 0 #000, 2px -2px 0 #000,-2px  2px 0 #000, 2px  2px 0 #000
+    }
+    .heading-secondary {
+      font-size:2.2rem;
+      line-height:1;
+      height:auto;
+      margin:2vh auto;
+      text-align:center;
+      width:90%;
+      padding:5px 5%;
+      color:#FFF;
+      text-shadow:-1px -1px 0 #000, 1px -1px 0 #000,-1px  1px 0 #000, 1px  1px 0 #000
+    }
+    .heading-tertiary {
+      font-size:1.8rem;
+      line-height:1;
+      color:#FFF;
+      font-weight:bold;
+      width:90%;
+      margin:20px auto!important;
+      padding:0px 5%;
+      text-align:center;
+      text-shadow:-1px -1px 0 #000, 1px -1px 0 #000,-1px  1px 0 #000, 1px  1px 0 #000
+    }
+    .heading-quaternary  {
+      position: relative;
+      display: inline-block;
+      font-size: 2.5rem;
+      line-height:1;
+      width:90%;
+      margin:10px auto!important;
+      padding:5px 5%;
+      text-align:center;
+      font-weight: 700;
+      background: linear-gradient(90deg in oklch, #ff007f, #7928ca, #0070f3);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent !important;
+      -webkit-text-fill-color: transparent !important;
+      z-index: 1;
+      filter: 
+        drop-shadow(0 1px #111111);
+      filter: 
+        drop-shadow(1px 0 0 #FFF);
+    }
+    .heading-quinary {
+      font-size:1.8rem;
+      line-height:1;
+      color:#FFF;
+      font-weight:bold;
+      width:90%;
+      margin:20px auto!important;
+      padding:0px 5%;
+      text-align:center;
+      text-shadow:-1px -1px 0 #000, 1px -1px 0 #000,-1px  1px 0 #000, 1px  1px 0 #000
+    }
+    .heading-senary {
+      font-size:1.2rem;
+      line-height:1;
+      color:#FFF;
+      font-weight:bold;
+      width:90%;
+      margin:20px auto!important;
+      padding:0px 5%;
+      text-align:center;
+      text-shadow:-1px -1px 0 #000, 1px -1px 0 #000,-1px  1px 0 #000, 1px  1px 0 #000
+    }
+
+     header {
       position:fixed;
       display:flex;
       width:100vw;
@@ -50,28 +147,6 @@
       text-shadow:-1px -1px 0#FFF, 1px -1px 0 #FFF,-1px  1px 0 #FFF, 1px  1px 0 #FFF;
 
     }
-    h4 {
-      position: relative;
-      display: inline-block;
-      font-size: 2.5rem;
-      line-height:1;
-      width:90%;
-      margin:10px auto!important;
-      padding:5px 5%;
-      text-align:center;
-      font-weight: 700;
-      background: linear-gradient(90deg in oklch, #ff007f, #7928ca, #0070f3);
-      -webkit-background-clip: text;
-      background-clip: text;
-      color: transparent !important;
-      -webkit-text-fill-color: transparent !important;
-      z-index: 1;
-      filter: 
-        drop-shadow(0 1px #111111);
-      filter: 
-        drop-shadow(1px 0 0 #FFF);
-    }
-
     p {
       color:#000;
       width:750px;
@@ -671,87 +746,13 @@
       z-index:99;
       interpolate-size: allow-keywords;
     }
-    .intro-panel-box-content h1, .outro-panel-box-content h2 {
-      display:flex;
-      font-size:6rem!important;
-      line-height:1!important;
-      color:#FFF!important;
-      width:90%!important;
-      height:auto;
-      top:0!important;
-      left:0;
-      flex-wrap:wrap;
-      margin:2.5vh auto;
-      text-align:left!important;
-      align-items:center;
-      text-shadow:-2px -2px 0 #000, 2px -2px 0 #000,-2px  2px 0 #000, 2px  2px 0 #000
-    }
-    .intro-panel-box-content h2, .outro-panel-box-content h3 {
-      font-size:2.2rem;
-      line-height:1;
-      height:auto;
-      margin:2vh auto;
-      text-align:center;
-      width:90%;
-      color:#FFF;
-      text-shadow:-1px -1px 0 #000, 1px -1px 0 #000,-1px  1px 0 #000, 1px  1px 0 #000
 
-    }
-    .intro-panel-box-content h3, .outro-panel-box-content h4 {
-      font-size:1.6rem;
-      line-height:1;
-      font-weight:bold;
-      width:100%;
-      margin:20px auto;
-      padding:0px 10px;
-      text-align:center;
-    }
-    .intro-panel-box-content h4, .outro-panel-box-content h5 {
-      font-size:2rem;
-      line-height:1;
-      color:#FFF;
-      font-weight:bold;
-      width:100%;
-      margin:20px auto;
-      padding:0px 10px;
-      text-align:center;
-      text-shadow:-1px -1px 0 #000, 1px -1px 0 #000,-1px  1px 0 #000, 1px  1px 0 #000
-    }
-
-
-    .panel-box-content h2 {
-      display:flex;
-      font-size:6rem;
-      line-height:1;
-      color:#FFF;
-      width:90%;
-      height:auto;
-      top:0!important;
-      left:0;
-      flex-wrap:wrap;
-      margin:2.5vh auto;
-      justify-content:center;
-      text-align:center!important;
-      align-items:center;
-      text-shadow:-2px -2px 0 #000, 2px -2px 0 #000,-2px  2px 0 #000, 2px  2px 0 #000
-    }
     .panel-box-content h2.left {
       text-align:left!important
     }
     .panel-box-content h2.center {
       text-align:center;
       width:100vw
-    }
-    .panel-box-content h3 {
-      font-size:2.2rem;
-      line-height:1;
-      height:auto;
-      margin:2vh auto;
-      text-align:center;
-      width:90%;
-      padding:5px 5%;
-      color:#FFF;
-      text-shadow:-1px -1px 0 #000, 1px -1px 0 #000,-1px  1px 0 #000, 1px  1px 0 #000
     }
 
     .panel-box-content h5 {
