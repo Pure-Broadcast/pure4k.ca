@@ -40,7 +40,7 @@
     }
     .heading-tertiary {
       font-size: clamp(0.8rem, 0.03rem + 3.28vmin, 1.875rem);  /* Scales from 0.8rem -> 1.875rem */
-      line-height: 1.2;
+      line-height: 1;
       font-weight: 600;
       color:#FFF;
       font-weight:bold;
@@ -54,7 +54,7 @@
       position: relative;
       display: inline-block;
       font-size: clamp(1rem, -0.43rem + 6.1vmin, 3rem);   /* Scales from 1rem -> 3rem */
-      line-height: .8!important;
+      line-height: .9!important;
       font-weight: 700;
       width:100%;
       margin:10px auto!important;
@@ -72,7 +72,7 @@
         drop-shadow(1px 0 0 #FFF);
     }
     .heading-quinary {
-      font-size: clamp(1rem, 0.95rem + 0.25vw, 1.125rem); /* 16px -> 18px */
+      font-size: clamp(0.9rem, 0.74rem + 0.69vmin, 1.125rem);   /* Scales from 0.9rem -> 1.125rem */
       line-height: 1.4;
       font-weight: 700;
       color:#FFF;
