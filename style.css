@@ -2362,44 +2362,12 @@ details.is-closing .content-wrapper {
        max-width:70%!important;
        height:auto!important
      }
-
-     .intro-panel-box-content h1, .outro-panel-box-content h2, .panel-box-content h2 {
-       font-size:2rem!important;
-       line-height:1;
-       width:96%!important;
-       text-align:left;
-       padding:0 2%!important;
-       margin:5px auto!important
-     }
-     .intro-panel-box-content h2, .outro-panel-box-content h3, .panel-box-content h3 {
-       font-size:1.1rem!important;
-       line-height:1;
-       width:96%;
-       padding:0 2%;
-       text-align:center;
-       margin:5px auto!important
-     }
-     .intro-panel-box-content h3, .outro-panel-box-content h4, .panel-box-content h4 {
-       font-size:1rem!important;
-       line-height:1.2;
-       width:100%;
-       padding:0;
-       text-align:center;
-       margin:2px auto!important
-     }
      .intro-panel-box-content p, .outro-panel-box-content p, .panel-box-content p {
        font-size:1rem!important;
        line-height:1;
        margin:auto!important;
        width:100%;
        padding:0;
-     }
-     .panel-box-content h5 {
-       font-size:1rem;
-       line-height:1;
-       width:100%;
-       padding: 0;
-       margin:auto
      }
      .mobile-panel-box-link-box {
       margin-bottom:-16px;
