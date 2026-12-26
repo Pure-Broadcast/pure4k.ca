@@ -749,14 +749,6 @@
       z-index:99;
       interpolate-size: allow-keywords;
     }
-
-    .panel-box-content h2.left {
-      text-align:left!important
-    }
-    .panel-box-content h2.center {
-      text-align:center;
-      width:100vw
-    }
     .panel-box-content h6 {
       font-size:1.2rem;
       line-height:1;
