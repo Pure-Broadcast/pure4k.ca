@@ -26,6 +26,22 @@
       align-items:center;
       text-shadow:-2px -2px 0 #000, 2px -2px 0 #000,-2px  2px 0 #000, 2px  2px 0 #000
     }
+    .heading-primary-centered {
+      display:flex;
+      font-size: clamp(1.8rem, -1.2rem + 12.8vmin, 6rem);   /* Scales from 1.8rem -> 6rem based on the smaller screen dimension */    
+      line-height: .9!important;
+      font-weight: 700;
+      width:90%!important;
+      height:auto;
+      top:0!important;
+      left:0;
+      flex-wrap:wrap;
+      margin:2vh auto;
+      justify-content: center;
+      text-align:center!important;
+      align-items:center!important;
+      text-shadow:-2px -2px 0 #000, 2px -2px 0 #000,-2px  2px 0 #000, 2px  2px 0 #000
+    }
     .heading-secondary {
       font-size: clamp(1rem, -0.07rem + 4.57vmin, 2.5rem); /* Scales from 1rem -> 2.5rem */
       line-height: 1;
@@ -720,7 +736,8 @@
     .panel-box-content, .intro-panel-box-content, .outro-panel-box-content {
       display:flex;
       flex-flow:column;
-      max-height:60%!important;
+      height:auto;
+      max-height:100%;
       width:100%;
       top:0;
       left:0;
