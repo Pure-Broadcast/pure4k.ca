@@ -1190,6 +1190,22 @@ details.is-closing .content-wrapper {
       text-align:center;
       height:auto;
     }
+    .this-box h5, .this-box i {
+      font-size:18px;
+      line-height:1;
+      background: #FFF;
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent !important;
+      -webkit-text-fill-color: transparent !important;
+      color:#FFF!important;
+      max-width:90%!important;
+      padding:0 5%!important;
+      top:0;
+      margin:10px auto!important;
+      text-align:center;
+      height:auto;
+    }
     .this-box-item {
       display:block;
       width:75%!important;
