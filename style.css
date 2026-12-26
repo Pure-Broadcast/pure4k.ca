@@ -1174,7 +1174,7 @@ details.is-closing .content-wrapper {
       background:rgb(255 255 255 /.1);
       transition:background .2s ease-in
     }
-    .this-box h4, .this-box i {
+    .this-box span {
       font-size:18px;
       line-height:1;
       background: #FFF;
