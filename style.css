@@ -89,7 +89,7 @@
         drop-shadow(1px 0 0 #FFF);
     }
     .heading-quinary {
-      font-size: clamp(0.9rem, 0.74rem + 0.69vmin, 1.125rem);   /* Scales from 0.9rem -> 1.125rem */
+      font-size: clamp(0.9rem, 0.11rem + 3.35vmin, 2rem);   /* Scales from 0.9rem -> 2rem */
       line-height: 1;
       font-weight: 700;
       color:#FFF;
