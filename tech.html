@@ -60,207 +60,107 @@
 {
   "@context": "https://schema.org",
   "@graph": [
-      {
-      "@type": "LocalBusiness",
-      "@id": "https://pure4k.ca",
-      "name": "Pure4K",
-      "url": "https://pure4k.ca",
-      "logo": "/apple-touch-icon.png",
-      "description": "Providing home and business A/V and IT Tech, multi-media production, website design, development and SEO while offering services at our downtown Toronto Studio.",
-      "priceRange": "$$",
-      "email": "pure4k.ca@gmail.com",
-      "image": "https://pure4k.ca/media/pure4k-home-page-hd.jpg",
-      "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 43.6570875,
-      "longitude": -79.3755719
-      },
-      "hasMap": [
-      {
-      "@type": "Map",
-      "name": "Google Maps Listing",
-      "url": "https://maps.app.goo.gl/VEpMXPmMywN7AQKd7"
-      },
-      {
-      "@type": "Map",
-      "name": "Apple Maps Listing",
-      "url": "https://maps.apple/p/M7HMZ-RCXZi9R9"
-      }
-      ],
-      "openingHoursSpecification": [
-        {   
-      "@type": "OpeningHoursSpecification",
-      "dayOfWeek": [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday",
-        "Saturday",
-        "Sunday"
-        ],
-      "opens": "00:00",
-      "closes": "23:59"
-        }
-      ],
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "105 Mutual St. #4",
-        "addressLocality": "Toronto",
-        "addressRegion": "ON",
-        "postalCode": "M5B 2B2",
-        "addressCountry": "CA"
-      },
-      "telephone": "+1-437-833-2031",
-      "sameAs": [
-        "https://www.reddit.com/user/ObjectiveFox7926/",
-        "https://www.youtube.com/@Pure4K--ca"
-      ]
-    },
     {
       "@type": "WebPage",
       "@id": "https://pure4k.ca/tech",
       "url": "https://pure4k.ca/tech",
-      "name": "B2B Audio Video And IT Tech Solution In Downtown Toronto",
-      "primaryImageOfPage": {
-        "@id": "https://pure4k.ca/photos/pure4k-tech-page-hd.jpg"
+      "name": "A/V & IT Tech Solution In Downtown Toronto | Pure4K",
+      "isPartOf": {
+        "@id": "https://pure4k.ca"
       },
-      "description": "Providing home and business A/V and IT Tech, multi-media production, website design, development and SEO while offering services at our downtown Toronto Studio."
+      "mainEntity": {
+        "@id": "https://pure4k.ca"
+      },
+      "description": "Downtown Toronto A/V and IT Tech contracting services for home and business. Hardware upgrades, LAN/WAN network design, cybersecurity strategies, and free tech audits."
     },
     {
-      "@type": "Product",
+      "@type": "Service",
       "@id": "https://pure4k.ca/tech",
-      "name": "Toronto Audio/Video Tech & IT Tech Services And Solutions",
-      "description": "Experienced AV and IT Tech fixing or upgrading your internet, network, LAN/WAN systems perfect for your home AND business technology, serving downtown Toronto.",
+      "name": "Downtown Toronto A/V & IT Tech Services",
+      "serviceType": "Audio/Visual and IT Technical Contracting",
+      "provider": {
+        "@id": "https://pure4k.ca"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "Toronto"
+      },
+      "url": "https://pure4k.ca/tech",
       "image": "https://pure4k.ca/media/pure4k-tech-page-promo-card-hd.jpg",
-      "keywords": "AV Tech, IT Tech, Web Design, Internet Tech Specialist Toronto, AVTech Toronto, ITTech Toronto,  Infrastructure Internet Specialist, Toronto", 
-      "brand": { "@type": "Brand", "name": "Pure4K" },
-      "logo": "/apple-touch-icon.png",
-      "review": {
-        "@type": "Review",
-        "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-        },
-        "author": {
-        "@type": "Person",
-        "name": "Aligned Insurance"
-        },
-        "reviewBody": "Fast, efficient and results driven.",
-        "datePublished": "2025-11-01"
-        },
-        "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "5",
-        "reviewCount": "1"
-        },
-      "offers": {
-        "@type": "Offer",
-        "priceCurrency": "CAD",
-        "price": "25.00",
-        "hasMerchantReturnPolicy": "",
-        "shippingDetails": "",
-        "priceValidUntil": "2028-01-01T00:00:00-04:00",
-        "priceSpecification": {
-          "@type": "UnitPriceSpecification",
-          "unitCode": "HOUR",
-          "price": "25.00"
-        },
-       "availability": "https://schema.org/InStock",
-       "url": "https://pure4k.ca/tech"
-      }
-    },
-    {
-      "@type": "Product",
-      "@id": "https://pure4k.ca/web",
-      "name": "B2B Website Design, Development and SEO Solutions",
-      "description": "Toronto Website Designer and Developer for SEO, Google ranking,  E-Commerce software and other web related tech services online at our downtown Toronto studio.",
-      "image": "https://pure4k.ca/media/pure4k-web-page-promo-card-hd.jpg",
-      "brand": { "@type": "Brand", "name": "Pure4K" },
-      "keywords": "#WebDev, #WebDesigner, #WebFixer, Web Dev Toronto, Web Design Toronto, Computer Geek For Hire, Website Google Ranking Service, Website Developer Toronto", 
-      "logo": "/apple-touch-icon.png",
-      "review": {
-        "@type": "Review",
-        "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-        },
-        "author": {
-        "@type": "Person",
-        "name": "Aligned Insurance"
-        },
-        "reviewBody": "Fast, efficient and results driven.",
-        "datePublished": "2025-11-01"
-        },
-        "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "5",
-        "reviewCount": "1"
-        },
-      "offers": {
-        "@type": "Offer",
-        "priceCurrency": "CAD",
-        "hasMerchantReturnPolicy": "",
-        "shippingDetails": "",
-        "priceValidUntil": "2028-01-01T00:00:00-04:00",
-        "price": "25.00",
-        "priceSpecification": {
-          "@type": "UnitPriceSpecification",
-          "priceCurrency": "CAD",
-          "minPrice": "25.00"
-        },
-        "availability": "https://schema.org/InStock",
-        "url": "https://pure4k.ca/web"
-      }
-    },
-    {
-      "@type": "Product",
-      "@id": "https://pure4k.ca/media",
-      "name": "B2B Multi-Media 4K Video Production Solution Studio Toronto",
-      "description": "Photo, Audio and 4K Video production studio downtown offers B2B Multi-Media production for your social media, web content and promotion in all popular formats.",
-      "image": "https://pure4k.ca/media/pure4k-media-page-promo-card-sd.jpg",
-      "brand": { "@type": "Brand", "name": "Pure4K" },
-      "keywords": "Multi-Media Producer Toronto, 4k Video Production Toronto, Video Editor Toronto, Davinci Resolve Editor Toronto",
-      "logo": "/apple-touch-icon.png",
-      "review": {
-        "@type": "Review",
-        "reviewRating": {
-        "@type": "Rating",
-        "ratingValue": "5",
-        "bestRating": "5"
-        },
-        "author": {
-        "@type": "Person",
-        "name": "Aligned Insurance"
-        },
-        "reviewBody": "Fast, efficient and results driven.",
-        "datePublished": "2025-11-01"
-        },
-        "aggregateRating": {
-        "@type": "AggregateRating",
-        "ratingValue": "5",
-        "reviewCount": "1"
-        },
-      "offers": {
-        "@type": "Offer",
-        "priceCurrency": "CAD",
-        "price": "25.00",
-        "hasMerchantReturnPolicy": "",
-        "shippingDetails": "",
-        "priceValidUntil": "2028-01-01T00:00:00-04:00",
-        "priceSpecification": {
-          "@type": "UnitPriceSpecification",
-          "unitCode": "HOUR",
-          "price": "25.00"
-        },
-        "availability": "https://schema.org/InStock",
-        "url": "https://pure4k.ca/media"
+      "description": "On-site A/V installation, ethernet wiring, network design, cybersecurity hardening, and system maintenance for downtown Toronto homes and businesses.",
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "A/V & IT Tech Service Rates",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Initial Home or Business Tech Audit",
+              "description": "In-studio or on-site downtown Toronto network and A/V assessment."
+            },
+            "price": "0.00",
+            "priceCurrency": "CAD",
+            "availability": "https://schema.org"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Audio/Video (A/V) Tech Services",
+              "description": "Basic A/V installation, setup, and hardware integration (4-hour minimum)."
+            },
+            "price": "25.00",
+            "priceCurrency": "CAD",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "unitCode": "HUR",
+              "priceCurrency": "CAD",
+              "price": "25.00"
+            },
+            "availability": "https://schema.org"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "IT Tech & Network Infrastructure Services",
+              "description": "LAN/WAN setup, system updates, troubleshooting, and security hardening (4-hour minimum)."
+            },
+            "price": "50.00",
+            "priceCurrency": "CAD",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "unitCode": "HUR",
+              "priceCurrency": "CAD",
+              "price": "50.00"
+            },
+            "availability": "https://schema.org"
+          },
+          {
+            "@type": "Offer",
+            "itemOffered": {
+              "@type": "Service",
+              "name": "Senior Tech Consulting & Infrastructure Strategy",
+              "description": "Enterprise-grade IT architecture, cybersecurity strategy, and upgrade planning (4-hour minimum)."
+            },
+            "price": "100.00",
+            "priceCurrency": "CAD",
+            "priceSpecification": {
+              "@type": "UnitPriceSpecification",
+              "unitCode": "HUR",
+              "priceCurrency": "CAD",
+              "price": "100.00"
+            },
+            "availability": "https://schema.org"
+          }
+        ]
       }
     }
   ]
 }
+</script>
+
 </script>
 </head>
 <body>
