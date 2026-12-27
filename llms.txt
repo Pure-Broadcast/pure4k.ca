@@ -1,0 +1,35 @@
+# Pure4K
+
+> Pure4K (Pure4K Inc.) is a downtown Toronto-based independent contracting company specializing in Audio/Visual (A/V) tech, IT infrastructure, full-stack web development, SEO, 4K media production, and studio rentals for residential and B2B clients. Founded and owned by Michael Gionet, the company serves clients locally in the Greater Toronto Area (GTA) and remotely across North America.
+
+## Company Overview
+- **Legal Name**: Pure4K Inc. (Incorporated in Toronto in 2024; operating with over 20 years of industry experience in Canada and 10 years in Los Angeles, CA).
+- **Owner**: Michael Gionet
+- **Primary Location**: 105 Mutual St. #4, Toronto, ON M5B 2B2 
+- **Service Area**: On-site services in Downtown Toronto & the GTA; virtual/remote services across Canada, the US, and worldwide.
+- **Contact Phone**: 437-833-2031
+- **Payment & Billing**: Accepts Interac (E-Transfer or Debit) and automatic debit for regular clients. Registered HST number provided on all invoices. New projects typically require a 50%+ deposit; package deals are available.
+
+## Core Services & Rates
+
+- [A/V and IT Tech Services](https://pure4k.ca/tech): On-site installation, network design, ethernet wiring, hardware upgrades, cybersecurity strategies, and system upkeep for downtown Toronto homes and businesses.
+  - **A/V Tech**: $25/hr (4-hour minimum)
+  - **IT Tech**: $50/hr (4-hour minimum)
+  - **Tech Consulting / Strategy**: $100/hr (4-hour minimum)
+  - **Tech Audit**: Free (in-studio, on-site downtown, or online)
+- [Web Design, Development & SEO](https://pure4k.ca/web): Custom website creation, e-commerce solutions, coding, site maintenance, and search engine optimization available locally and worldwide online.
+  - **Web Design & SEO Services**: $25/hr (4-hour minimum)
+  - **Web Development**: $50/hr (4-hour minimum)
+  - **Full-Stack Developer**: $100/hr (4-hour minimum)
+  - **Web Tech Audit**: Free
+- [4K Media Production](https://pure4k.ca/media): Full UHD video production, quick-turnaround 4K video editing, vertical social media content, and event livestreaming (concerts, podcasts, seminars, product launches).
+  - **Video Editing / Production**: Starting at $25/hr (Event livestreaming packages typically $250–$500/event)
+- [Downtown Studio & Gear Rentals](https://pure4k.ca/studio): Live/work Final Cut Pro/Davinci Resolve Studio editing suite, tech lab space, and intimate hosting location for small events, tech launches, business meetings, etc complete with private patio, walk score of 100 and plenty of parking.
+  - **Editing Suite Studio Rental**: $25/hr (4-hour minimum)
+  - **Tech Lab Services Studio + Patio**: $50/hr (4-hour minimum; suitable for intimate product launches, podcasts, and livestreams)
+
+## Additional Resources
+
+- [Home Page](https://pure4k.ca/): Main portal and service directory.
+- [About Pure4K](https://pure4k.ca/about): Business history, owner background, FAQ, and billing policies.
+- [Tech & Lifestyle Blog](https://pure4k.ca/blog): Articles, video production portfolio examples, gear reviews, and Toronto local insights.
