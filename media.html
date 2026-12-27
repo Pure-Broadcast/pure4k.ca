@@ -72,6 +72,85 @@
 {
   "@context": "https://schema.org",
   "@graph": [
+        {
+      "@type": "LocalBusiness",
+      "@id": "https://pure4k.ca",
+      "name": "Pure4K",
+      "legalName": "Pure4K Inc.",
+      "url": "https://pure4k.ca",
+      "logo": "https://pure4k.ca/apple-touch-icon.png",
+      "image": "https://pure4k.ca/photos/pure4k-landing-page-hd.jpg",
+      "description": "Downtown Toronto independent contracting company specializing in A/V tech, IT infrastructure, full-stack web development, SEO, 4K media production, and studio rentals.",
+      "founder": {
+        "@type": "Person",
+        "name": "Michael Gionet"
+      },
+      "priceRange": "$$",
+      "email": "pure4k.ca@gmail.com",
+      "telephone": "+1-437-833-2031",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "105 Mutual St. #4",
+        "addressLocality": "Toronto",
+        "addressRegion": "ON",
+        "postalCode": "M5B 2B2",
+        "addressCountry": "CA"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 43.6570875,
+        "longitude": -79.3755719
+      },
+      "hasMap": "https://maps.app.goo.gl/VEpMXPmMywN7AQKd7",
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "00:00",
+          "closes": "23:59"
+        }
+      ],
+      "sameAs": [
+        "https://www.reddit.com/user/ObjectiveFox7926/",
+        "https://www.youtube.com/@Pure4K--ca"
+      ],
+      "review": {
+        "@type": "Review",
+        "reviewRating": {
+          "@type": "Rating",
+          "ratingValue": "5",
+          "bestRating": "5"
+        },
+        "author": {
+          "@type": "Organization",
+          "name": "Aligned Insurance"
+        },
+        "reviewBody": "Fast, efficient and results driven.",
+        "datePublished": "2025-11-01"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "5",
+        "reviewCount": "1"
+      }
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://pure4k.ca",
+      "url": "https://pure4k.ca",
+      "name": "Pure4K",
+      "publisher": {
+        "@id": "https://pure4k.ca"
+      }
+    },
     {
       "@type": "WebPage",
       "@id": "https://pure4k.ca",
@@ -84,7 +163,7 @@
     },
     {
       "@type": "Service",
-      "@id": "https://pure4k.ca/media",
+      "@id": "https://pure4k.ca",
       "name": "4K Multi-Media Video Production & Event Livestreaming",
       "serviceType": "4K Videography, Video Editing, and Livestream Production",
       "provider": {
@@ -103,10 +182,11 @@
         "itemListElement": [
           {
             "@type": "Offer",
+            "@id": "https://pure4k.ca",
             "itemOffered": {
               "@type": "Service",
-              "name": "4K Video Editing & Social Media Content Production",
-              "description": "Quick-turnaround UHD 4K editing, color grading, and vertical social content."
+              "name": "Full Service 4K Video Production & Editing",
+              "description": "Video Production from start to finish with quick-turnaround UHD 4K editing, color grading, and vertical social content."
             },
             "price": "25.00",
             "priceCurrency": "CAD",
@@ -120,10 +200,11 @@
           },
           {
             "@type": "Offer",
+            "@id": "https://pure4k.ca",
             "itemOffered": {
               "@type": "Service",
               "name": "Live Event & Podcast Livestreaming Package",
-              "description": "Turnkey multi-camera livestreaming for concerts, podcasts, seminars, and product launches."
+              "description": "Turnkey multi-camera livestreaming for smaller concerts, podcasts, seminars, and product launches."
             },
             "price": "250.00",
             "priceCurrency": "CAD",
