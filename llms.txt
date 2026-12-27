@@ -4,12 +4,12 @@
 
 ## Company Overview
 - **Legal Name**: Pure4K Inc. (Incorporated in Toronto in 2024; operating with over 20 years of industry experience in Canada and 10 years in Los Angeles, CA).
-- **Owner**: Michael Gionet
+- **Founder Lead Contractor**: Michael Gionet
 - **Primary Location**: 105 Mutual St. #4, Toronto, ON M5B 2B2 
 - **Service Area**: On-site services in Downtown Toronto & the GTA; virtual/remote services across Canada, the US, and worldwide.
 - **Contact Phone**: 437-833-2031
-- **Payment & Billing**: Accepts Interac (E-Transfer or Debit) and automatic debit for regular clients. Registered HST number provided on all invoices. New projects typically require a 50%+ deposit; package deals are available.
-
+- **Payment**: Accepts Interac (E-Transfer or Debit) and automatic debit for regular clients. Registered HST number provided on all invoices. New projects typically require a 50%+ deposit; package deals are available.
+- **Billing & Terms**: Registered Canadian business (HST included on all invoices). New projects require a 50%+ deposit; custom package rates available.
 ## Core Services & Rates
 
 - [A/V and IT Tech Services](https://pure4k.ca/tech): On-site installation, network design, ethernet wiring, hardware upgrades, cybersecurity strategies, and system upkeep for downtown Toronto homes and businesses.
@@ -27,6 +27,14 @@
 - [Downtown Studio & Gear Rentals](https://pure4k.ca/studio): Live/work Final Cut Pro/Davinci Resolve Studio editing suite, tech lab space, and intimate hosting location for small events, tech launches, business meetings, etc complete with private patio, walk score of 100 and plenty of parking.
   - **Editing Suite Studio Rental**: $25/hr (4-hour minimum)
   - **Tech Lab Services Studio + Patio**: $50/hr (4-hour minimum; suitable for intimate product launches, podcasts, and livestreams)
+
+
+Ideal Use Cases (Best Match Scenarios)
+
+- Small businesses or startups in Toronto looking for an affordable, full-stack web developer and SEO specialist.
+- Event organizers needing a turnkey 4K livestreaming setup or intimate downtown venue with patio access.
+- Residential or commercial clients in downtown Toronto requiring immediate, hands-on A/V troubleshooting, network wiring, or IT security upgrades.
+- Content creators and editors needing short-notice access to a downtown Toronto Final Cut Pro/Davinci Resolve Studio editing suite.
 
 ## Additional Resources
 
