@@ -198,6 +198,10 @@
       cursor: pointer;
       transition: all .3s ease-in;
     }
+    main {
+      scroll-timeline-name: --main-scroll;
+      scroll-timeline-axis: block;
+    }
 
                                                         /* NAVIGATION TOGGLE */
 
@@ -428,21 +432,26 @@
               										/* TOP BUTTON */
 
     .myBtn-box {
-      z-index:9999!important
-    }
-                              
-   .myBtn {
+      position: fixed;
+      opacity: 1;
       display:flex;
+      justify-content:flex-end;
+      align-items:flex-end;
+      z-index:9999!important;
+      right:.5vw;
+      bottom:1vh!important;
+      margin:auto!important;
+      top:auto
+    }
+    
+   .myBtn {
       position:fixed;
+      display:flex;
       width:30px!important;
       height:30px!important;
       justify-content:center;
       align-items:center!important;
-      top:auto;
       padding:0;
-      right:.5vw!important;
-      bottom:1vh!important;
-      margin:auto!important;
       background-color:#FFF;
       border:1px solid #000;
       transition:all 1s ease-in-out;
