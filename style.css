@@ -110,6 +110,15 @@
       text-align:center;
       text-shadow:-1px -1px 0 #000, 1px -1px 0 #000,-1px  1px 0 #000, 1px  1px 0 #000
     }
+    address {
+      font-size: clamp(0.875rem, 0.85rem + 0.15vw, 1rem); /* 14px -> 16px */
+      color:#000;
+      font-weight:bold;
+      margin:0 auto;
+      text-align:center;
+      width:100%;
+      font-style: normal
+    }
      header {
       position:fixed;
       display:flex;
